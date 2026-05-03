@@ -69,8 +69,7 @@ class MyApp extends StatelessWidget {
   }
 }
 
-/// AuthGate — cek apakah user sudah login atau belum,
-/// dan arahkan ke dashboard yang sesuai dengan role mereka.
+
 class AuthGate extends StatelessWidget {
   const AuthGate({super.key});
 
